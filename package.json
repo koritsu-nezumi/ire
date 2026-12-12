@@ -1,0 +1,25 @@
+{
+  "name": "ire",
+  "description": "I.R.E. Inventory Reservations Engine",
+  "type": "module",
+  "private": true,
+  "author": {
+    "name": "Koritsu Nezumi",
+    "url": "https://github.com/koritsu-nezumi"
+  },
+  "scripts": {
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@effect/sql-pglite": "^4.2.1",
+    "@effect/vitest": "^4.2.1",
+    "effect": "^4.2.1",
+    "vitest": "^5.1.2"
+  }
+}
